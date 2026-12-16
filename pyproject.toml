@@ -1,0 +1,22 @@
+[project]
+name = "personal-mentor"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi[standard]>=0.168.1",
+    "langchain>=1.7.0",
+    "langchain-google-genai>=4.6.0",
+    "langgraph>=1.3.3",
+    "langsmith>=0.17.0",
+    "python-dotenv>=1.2.4",
+    "specifyplus>=0.0.20.post1",
+]
+
+[dependency-groups]
+dev = [
+    "httpx>=0.29.0",
+    "pytest>=9.2.0",
+    "pytest-asyncio>=1.5.0",
+]
